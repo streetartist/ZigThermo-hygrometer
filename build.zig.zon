@@ -5,7 +5,7 @@
     .dependencies = .{
         // Keep this path dependency local and reproducible. Replace with a
         // pinned .url/.hash dependency when you standardize on a MicroZig release.
-        .microzig = .{ .path = "..\\..\\ioc2microzig\\microzig" },
+        .microzig = .{ .path = "microzig" },
     },
     .paths = .{
         "build.zig",
