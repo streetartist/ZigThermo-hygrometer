@@ -1,0 +1,30 @@
+# Zig build cache and outputs
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Common binary/artifact files that may be emitted outside zig-out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
